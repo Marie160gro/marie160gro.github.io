@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONT SPECIAL DESIGNS LLC</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #FFD400;
+    color: #111;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 212, 0, 0.95);
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    font-weight: 600;
+    margin-left: 25px;
+}
+
+.hero {
+    background: 
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://images.unsplash.com/photo-1583591900414-7031eb309cb6?w=1600&auto=format&fit=crop&q=80") center/cover no-repeat;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.frame {
+    border: 3px solid #111;
+    padding: 40px;
+    max-width: 900px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+}
+
+.card h3 {
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 15px;
+}
+
+.process-step {
+    border-left: 5px solid #111;
+    padding-left: 20px;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    font-size: 1rem;
+}
+
+form button {
+    background: #111;
+    color: #FFD400;
+    padding: 15px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.email-box {
+    border: 3px solid #111;
+    padding: 30px;
+    font-size: 1.1rem;
+}
+
+footer {
+    padding: 30px 8%;
+    background: #111;
+    color: #FFD400;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <strong>ONT SPECIAL DESIGNS LLC</strong>
+    <div>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#advantages">Why Us</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <span class="subtitle">Marketing • SEO • Branding • Design</span>
+    <h1>ONT SPECIAL DESIGNS LLC</h1>
+    <p>
+        We build brands that are impossible to ignore.  
+        From strategic SEO growth to bold visual identity and conversion-focused marketing,
+        we help companies stand out, scale faster, and dominate their niche with confidence.
+    </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <span class="subtitle">Who We Are</span>
+    <div class="frame">
+        <p>
+            ONT SPECIAL DESIGNS LLC is a creative marketing agency focused on measurable growth, not empty promises.
+            We work with businesses that want clarity, visibility, and strong positioning in competitive markets.
+            Our team combines analytical thinking with bold creative execution to build brands that last.
+            Every project starts with understanding your audience, your goals, and your market reality.
+            We don’t chase trends — we design strategies that perform long-term.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <span class="subtitle">What We Deliver</span>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Marketing Strategy & Growth</h3>
+            <p>
+                We design marketing systems built around real customer behavior.
+                From positioning to funnels, every action is planned for conversion and scalability.
+                Our strategies are practical, data-driven, and ready to execute.
+            </p>
+        </div>
+        <div class="card">
+            <h3>SEO & Digital Visibility</h3>
+            <p>
+                We improve how your brand is found, understood, and trusted online.
+                Our SEO focuses on structure, content authority, and technical clarity.
+                The goal is not traffic — the goal is qualified demand.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Branding & Design Systems</h3>
+            <p>
+                We create visual identities that communicate confidence and consistency.
+                From brand language to design assets, everything works as one system.
+                Your brand becomes recognizable, credible, and memorable.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section id="advantages">
+    <span class="subtitle">Why Clients Choose Us</span>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Strategy Before Design</h3>
+            <p>
+                We never design blindly.
+                Every visual and message is connected to business goals and user intent.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Clear Communication</h3>
+            <p>
+                No agency jargon.
+                We explain decisions, results, and next steps in a way clients understand.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Long-Term Thinking</h3>
+            <p>
+                We build foundations, not quick fixes.
+                Our work is meant to scale with your business.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+    <span class="subtitle">How We Work</span>
+    <div class="grid-3">
+        <div class="process-step">
+            <h3>01 — Discovery</h3>
+            <p>
+                We analyze your market, audience, and current positioning.
+                This phase defines direction and priorities.
+            </p>
+        </div>
+        <div class="process-step">
+            <h3>02 — Strategy & Creation</h3>
+            <p>
+                We develop the strategy and build the visual and marketing assets.
+                Every element is tested against objectives.
+            </p>
+        </div>
+        <div class="process-step">
+            <h3>03 — Launch & Optimization</h3>
+            <p>
+                We launch, measure performance, and refine continuously.
+                Growth is an ongoing process, not a one-time action.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <span class="subtitle">Let’s Start a Conversation</span>
+    <div class="contact">
+        <div>
+            <p>
+                If you’re ready to build a stronger brand and improve your market presence,
+                we’d love to hear from you.
+                Tell us about your goals — we’ll take care of the strategy.
+            </p>
+
+            <form>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea rows="4" placeholder="Tell us about your project"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <div class="email-box">
+            <p><strong>Email:</strong><br>
+            contact@ontspecialdesigns.agency</p><br>
+
+            <p><strong>Address:</strong><br>
+            3350 Shelby St Ste 200<br>
+            Ontario, CA 91764<br>
+            United States
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 ONT SPECIAL DESIGNS LLC. All rights reserved.
+</footer>
+
+</body>
+</html>
